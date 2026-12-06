@@ -1,6 +1,8 @@
 // Offline support (see docs/DECISIONS.md D20). Hand-written, no build plugin:
 // - page navigations: network first, cached copy when offline;
-// - everything else from this origin (hashed JS/CSS, icons): cache first, filled as fetched.
+// - everything else from this origin (hashed JS/CSS, icons): cache first, filled as fetched;
+// - after a fresh page arrives, hashed files it no longer uses are removed from the cache
+//   (each build has new file names, so they would otherwise pile up).
 // Bump VERSION to drop old caches after a breaking change to this file.
 const VERSION = 'v1';
 const CACHE = `chord-variants-${VERSION}`;
@@ -29,8 +31,14 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(req)
         .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put('./', copy));
+          if (res.ok) {
+            const copy = res.clone();
+            event.waitUntil(copy.text().then(async (html) => {
+              const c = await caches.open(CACHE);
+              await c.put('./', new Response(html, { headers: copy.headers }));
+              await prune(c, html);
+            }));
+          }
           return res;
         })
         .catch(() => caches.match('./')),
@@ -52,3 +60,22 @@ self.addEventListener('fetch', (event) => {
     ),
   );
 });
+
+/**
+ * Drop cached build files (assets/…) the current page doesn't reference: they belong to
+ * older versions. Everything the app loads is linked from index.html (one JS and one CSS
+ * file); if the build ever splits code into lazily loaded chunks, keep those too.
+ */
+async function prune(cache, html) {
+  const used = new Set([...html.matchAll(/assets\/[\w.-]+/g)].map((m) => m[0]));
+  const keys = await cache.keys();
+  await Promise.all(
+    keys
+      .filter((req) => {
+        const path = new URL(req.url).pathname;
+        const i = path.indexOf('/assets/');
+        return i !== -1 && !used.has(path.slice(i + 1));
+      })
+      .map((req) => cache.delete(req)),
+  );
+}
