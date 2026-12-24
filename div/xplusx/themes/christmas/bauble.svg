@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Christmas bauble</title>
+  <rect x="2" y="2" width="124" height="124" rx="10" fill="#000"/>
+  <g transform="translate(64 66) scale(0.88) translate(-64 -64)">
+  <g fill="none" stroke="#FF3B3B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- hanging loop -->
+    <ellipse cx="64" cy="25" rx="6" ry="6.5"/>
+    <!-- ball -->
+    <circle cx="64" cy="73" r="35"/>
+    <!-- decorative waves -->
+    <path d="M30 64 Q47 56 64 64 T98 64"/>
+    <path d="M30 84 Q47 76 64 84 T98 84"/>
+    <!-- shine -->
+    <path d="M43 56 A26 26 0 0 1 55 45"/>
+  </g>
+  <g fill="#FF3B3B">
+    <!-- cap -->
+    <rect x="55" y="31" width="18" height="9" rx="2"/>
+    <!-- dots between the waves -->
+    <circle cx="44" cy="74" r="2.5"/><circle cx="64" cy="74" r="2.5"/><circle cx="84" cy="74" r="2.5"/>
+  </g>
+  </g>
+</svg>

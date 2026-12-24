@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Present</title>
+  <rect x="2" y="2" width="124" height="124" rx="10" fill="#000"/>
+  <g transform="translate(64 66) scale(0.88) translate(-64 -64)">
+  <g fill="none" stroke="#B65CFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- bow loops -->
+    <path d="M64 46 C56 30 38 24 38 36 C38 44 52 46 64 46"/>
+    <path d="M64 46 C72 30 90 24 90 36 C90 44 76 46 64 46"/>
+    <path d="M45 35 C50 37 56 41 61 45"/>
+    <path d="M83 35 C78 37 72 41 67 45"/>
+    <!-- lid and box -->
+    <rect x="26" y="46" width="76" height="15" rx="3"/>
+    <rect x="31" y="61" width="66" height="46" rx="2"/>
+  </g>
+  <g fill="#B65CFF">
+    <!-- ribbon and knot -->
+    <rect x="58" y="47.5" width="12" height="58"/>
+    <ellipse cx="64" cy="45" rx="6" ry="5"/>
+    <!-- dots on the wrapping -->
+    <circle cx="42" cy="73" r="2.5"/><circle cx="48" cy="90" r="2.5"/><circle cx="40" cy="99" r="2.5"/>
+    <circle cx="84" cy="73" r="2.5"/><circle cx="80" cy="90" r="2.5"/><circle cx="88" cy="99" r="2.5"/>
+  </g>
+  </g>
+</svg>

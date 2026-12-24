@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Christmas tree</title>
+  <rect x="2" y="2" width="124" height="124" rx="10" fill="#000"/>
+  <g transform="translate(64 66) scale(0.88) translate(-64 -64)">
+  <g fill="none" stroke="#3BE34A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- three tiers -->
+    <path d="M64 30 L42 56 L52 56 L34 79 L45 79 L26 101 L102 101 L83 79 L94 79 L76 56 L86 56 Z"/>
+    <!-- trunk -->
+    <path d="M57 101 V112 H71 V101"/>
+    <!-- garlands -->
+    <path d="M49 54 Q64 62 79 54"/>
+    <path d="M41 77 Q64 88 87 77"/>
+  </g>
+  <g fill="#3BE34A">
+    <!-- star -->
+    <path d="M64 13 L66.6 20.4 L74.5 20.6 L68.2 25.4 L70.5 33 L64 28.5 L57.5 33 L59.8 25.4 L53.5 20.6 L61.4 20.4 Z"/>
+    <!-- baubles -->
+    <circle cx="64" cy="45" r="2.5"/>
+    <circle cx="56" cy="68" r="2.5"/><circle cx="73" cy="70" r="2.5"/>
+    <circle cx="48" cy="92" r="2.5"/><circle cx="64" cy="94" r="2.5"/><circle cx="80" cy="92" r="2.5"/>
+  </g>
+  </g>
+</svg>
