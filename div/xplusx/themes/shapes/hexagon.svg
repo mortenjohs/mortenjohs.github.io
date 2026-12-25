@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Hexagon</title>
+  <rect x="2" y="2" width="124" height="124" rx="10" fill="#000"/>
+  <g transform="translate(64 66) scale(0.88) translate(-64 -64)">
+  <g fill="none" stroke="#FF3B3B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="64.0,14.0 107.3,39.0 107.3,89.0 64.0,114.0 20.7,89.0 20.7,39.0"/><polygon points="64.0,33.0 90.8,48.5 90.8,79.5 64.0,95.0 37.2,79.5 37.2,48.5"/>
+  </g>
+  <g fill="#FF3B3B">
+    <polygon points="64.0,54.0 72.7,59.0 72.7,69.0 64.0,74.0 55.3,69.0 55.3,59.0"/><circle cx="99.0" cy="64.0" r="2.5"/><circle cx="81.5" cy="94.3" r="2.5"/><circle cx="46.5" cy="94.3" r="2.5"/><circle cx="29.0" cy="64.0" r="2.5"/><circle cx="46.5" cy="33.7" r="2.5"/><circle cx="81.5" cy="33.7" r="2.5"/>
+  </g>
+  </g>
+</svg>

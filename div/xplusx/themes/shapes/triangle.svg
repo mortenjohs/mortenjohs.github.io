@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Triangle</title>
+  <rect x="2" y="2" width="124" height="124" rx="10" fill="#000"/>
+  <g transform="translate(64 66) scale(0.88) translate(-64 -64)">
+  <g fill="none" stroke="#00B0F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="64.0,20.0 109.0,98.0 19.0,98.0"/><polygon points="64.0,40.0 91.7,88.0 36.3,88.0"/>
+  </g>
+  <g fill="#00B0F0">
+    <polygon points="64.0,62.0 72.7,77.0 55.3,77.0"/><circle cx="64.0" cy="30.0" r="2.5"/><circle cx="100.4" cy="93.0" r="2.5"/><circle cx="27.6" cy="93.0" r="2.5"/>
+  </g>
+  </g>
+</svg>

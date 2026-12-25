@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Star</title>
+  <rect x="2" y="2" width="124" height="124" rx="10" fill="#000"/>
+  <g transform="translate(64 66) scale(0.88) translate(-64 -64)">
+  <g fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="64.0,15.0 76.3,50.0 113.5,50.9 84.0,73.5 94.6,109.1 64.0,88.0 33.4,109.1 44.0,73.5 14.5,50.9 51.7,50.0"/>
+  </g>
+  <g fill="#FFFFFF">
+    <polygon points="64.0,53.0 67.5,62.1 77.3,62.7 69.7,68.9 72.2,78.3 64.0,73.0 55.8,78.3 58.3,68.9 50.7,62.7 60.5,62.1"/><circle cx="81.6" cy="42.7" r="2.5"/><circle cx="92.5" cy="76.3" r="2.5"/><circle cx="64.0" cy="97.0" r="2.5"/><circle cx="35.5" cy="76.3" r="2.5"/><circle cx="46.4" cy="42.7" r="2.5"/>
+  </g>
+  </g>
+</svg>

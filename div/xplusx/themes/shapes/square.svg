@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Square</title>
+  <rect x="2" y="2" width="124" height="124" rx="10" fill="#000"/>
+  <g transform="translate(64 66) scale(0.88) translate(-64 -64)">
+  <g fill="none" stroke="#B65CFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="102.2,25.8 102.2,102.2 25.8,102.2 25.8,25.8"/><polygon points="88.0,40.0 88.0,88.0 40.0,88.0 40.0,40.0"/>
+  </g>
+  <g fill="#B65CFF">
+    <polygon points="71.8,56.2 71.8,71.8 56.2,71.8 56.2,56.2"/><circle cx="95.0" cy="64.0" r="2.5"/><circle cx="64.0" cy="95.0" r="2.5"/><circle cx="33.0" cy="64.0" r="2.5"/><circle cx="64.0" cy="33.0" r="2.5"/>
+  </g>
+  </g>
+</svg>
