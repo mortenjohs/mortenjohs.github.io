@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <!-- RobotMonty's Home Screen icon (D-040): the favicon's die on the page's dark background. public/apple-touch-icon.png is drawn from it. -->
+  <rect width="180" height="180" fill="#0e0f15"/>
+  <rect x="30" y="30" width="120" height="120" rx="24" fill="#ffd54a"/>
+  <circle cx="62" cy="62" r="12" fill="#1a1500"/>
+  <circle cx="90" cy="90" r="12" fill="#1a1500"/>
+  <circle cx="118" cy="118" r="12" fill="#1a1500"/>
+</svg>
